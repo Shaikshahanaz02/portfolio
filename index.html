@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shahanaz's personal portfolio - ECE graduate and Java Full Stack developer.">
+  <title>Shahanaz | Developer Portfolio</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Shahanaz<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-accent px-3" href="#contact">Contact Me</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7 order-2 order-lg-1">
+          <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, I'M</p>
+          <h1>Shaik <span>Shahanaz</span></h1>
+          <h2 class="hero-role">ECE Graduate <span class="role-divider">|</span> Java Full Stack Developer</h2>
+          <p class="hero-description">
+            I enjoy turning ideas into clean, responsive web experiences and building practical
+            applications with Java. I’m a curious learner who loves solving problems and growing
+            through real-world projects.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a class="btn btn-accent btn-lg" href="#projects">Explore My Work <i class="bi bi-arrow-up-right ms-1"></i></a>
+            <a class="btn btn-outline-light btn-lg" href="#contact">Let's Connect</a>
+          </div>
+          <div class="social-links mt-4">
+            <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:your.email@example.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-5 order-1 order-lg-2 text-center">
+          <div class="portrait-wrap">
+            <div class="portrait-glow"></div>
+            <img src="assets/profile.jpeg" alt="Portrait of Shahanaz" class="profile-photo" style="width: 280px; height: 320px; object-fit: cover; border-radius: 12px; display: block; margin: 0 auto;">
+            <div class="floating-note"><i class="bi bi-code-slash"></i><span>Learning by<br>building</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint d-none d-lg-flex"><span></span> SCROLL TO EXPLORE</div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section-space">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>A little <span>about me</span></h2>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-7">
+          <div class="content-card h-100">
+            <p class="lead-copy">I'm an Electronics and Communication Engineering graduate exploring the world of software development.</p>
+            <p>
+              I have worked on academic projects involving Java and digital image processing, and
+              I’m currently strengthening my skills in Java Full Stack development. I like learning
+              concepts step by step, understanding how things work, and applying them to useful projects.
+            </p>
+            <p class="mb-0">My goal is to begin my career in a role where I can contribute, keep learning, and build reliable solutions.</p>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="mini-facts h-100">
+            <div class="fact"><i class="bi bi-mortarboard"></i><div><small>EDUCATION</small><strong>B.Tech – ECE</strong></div></div>
+            <div class="fact"><i class="bi bi-laptop"></i><div><small>FOCUS</small><strong>Java Full Stack</strong></div></div>
+            <div class="fact"><i class="bi bi-lightbulb"></i><div><small>INTEREST</small><strong>Problem Solving & Web Development</strong></div></div>
+            <div class="fact"><i class="bi bi-geo-alt"></i><div><small>BASED IN</small><strong>India</strong></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section-space section-dark">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>My <span>skills</span></h2>
+        <p class="section-subtitle">Technologies I have learned and continue to improve.</p>
+      </div>
+      <div class="row g-3">
+        <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-html"></i><strong>HTML5</strong><small>Structure</small></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-css"></i><strong>CSS3</strong><small>Styling</small></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-bootstrap"></i><strong>Bootstrap</strong><small>Responsive UI</small></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-filetype-js"></i><strong>JavaScript</strong><small>Fundamentals</small></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-cup-hot"></i><strong>Java</strong><small>Core Java</small></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-database"></i><strong>MySQL</strong><small>Database</small></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-git"></i><strong>Git & GitHub</strong><small>Version control</small></div></div>
+        <div class="col-6 col-md-4 col-lg-3"><div class="skill-card"><i class="bi bi-diagram-3"></i><strong>OOP Concepts</strong><small>Java</small></div></div>
+      </div>
+      <p class="skills-note mt-3">You can edit these skill cards to match your current proficiency.</p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-space">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+        <h2>Featured <span>projects</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <article class="project-card h-100">
+            <div class="project-number">01</div>
+            <div class="project-icon"><i class="bi bi-bus-front"></i></div>
+            <h3>College Bus Pass Management System</h3>
+            <p>A Java-based application to manage student registration and bus pass details through a simple menu-driven workflow.</p>
+            <div class="tag-list"><span>Java</span><span>OOP</span><span>File Handling</span></div>
+            <p class="project-role"><strong>Key concepts:</strong> Classes, objects, ArrayList, file handling and exception handling.</p>
+          </article>
+        </div>
+        <div class="col-lg-4">
+          <article class="project-card h-100">
+            <div class="project-number">02</div>
+            <div class="project-icon"><i class="bi bi-hand-index-thumb"></i></div>
+            <h3>Hand Gesture Recognition</h3>
+            <p>An academic project focused on recognizing hand gestures from image data and converting the detected gestures into text.</p>
+            <div class="tag-list"><span>Image Processing</span><span>Python</span><span>ML</span></div>
+            <p class="project-role"><strong>Key concepts:</strong> Image preprocessing and classification approaches such as SVM, KNN and CNN.</p>
+          </article>
+        </div>
+        <div class="col-lg-4">
+          <article class="project-card h-100">
+            <div class="project-number">03</div>
+            <div class="project-icon"><i class="bi bi-ev-front"></i></div>
+            <h3>Wireless Power Transfer for EVs</h3>
+            <p>A major academic project analyzing performance parameters of an innovative coil design for effective wireless power transfer in electric vehicles.</p>
+            <div class="tag-list"><span>EV</span><span>Wireless Power</span><span>Coil Design</span></div>
+            <p class="project-role"><strong>Focus:</strong> Coil design analysis and performance parameters.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section-space section-dark">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">MY LEARNING JOURNEY</p>
+        <h2>Education & <span>training</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-date">BACHELOR'S DEGREE</div>
+          <h3>B.Tech – Electronics & Communication Engineering</h3>
+          <p>Graduated in 2026 · Chennai, India</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-date">FULL STACK TRAINING</div>
+          <h3>Java Full Stack Development</h3>
+          <p>Codegnan · Core Java, frontend fundamentals, SQL and full-stack concepts</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-date">TECHNICAL TRAINING</div>
+          <h3>VLSI & EV Training</h3>
+          <p>NSIC VLSI design training and electric vehicle training at BIHER</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section-space">
+    <div class="container">
+      <div class="contact-panel">
+        <p class="eyebrow">HAVE AN OPPORTUNITY?</p>
+        <h2>Let's build something <span>great together.</span></h2>
+        <p>I'm open to entry-level opportunities, internships and conversations about technology.</p>
+        <a class="btn btn-accent btn-lg mt-2" href="mailto:your.email@example.com">Say Hello <i class="bi bi-send ms-1"></i></a>
+        <div class="contact-details">
+          <span><i class="bi bi-envelope"></i> your.email@example.com</span>
+          <span><i class="bi bi-geo-alt"></i> India</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">© <span id="year"></span> Shaik Shahanaz. Made with care.</p>
+      <a href="#home">Back to top <i class="bi bi-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
